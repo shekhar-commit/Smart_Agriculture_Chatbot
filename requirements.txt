@@ -1,0 +1,15 @@
+Flask==3.0.3
+Werkzeug==3.0.3
+groq==0.9.0
+gTTS==2.5.1
+python-dotenv==1.0.1
+requests==2.32.3
+
+
+# Kaunsi library kis kaam ki hai?
+# Flask → tumhara web app / chatbot website chalane ke liye
+# Werkzeug → file upload (secure_filename) ke liye
+# groq → AI model + speech transcription ke liye
+# gTTS → text ko audio me convert karne ke liye
+# python-dotenv → .env file se API key load karne ke liye
+# requests (optional) → kabhi API/debugging me useful
